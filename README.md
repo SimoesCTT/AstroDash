@@ -1,5 +1,11 @@
 # AstroDash
 
+
+<!-- payhip-funnel -->
+> **▶ Get AstroDash ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/SENou?utm_source=github&utm_medium=readme&utm_campaign=AstroDash) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 AstroDash is a native Android astronomy and space weather telemetry dashboard built with Jetpack Compose, Kotlin, Retrofit, and Material 3. It delivers real-time atmospheric and space science data streams optimized for modern Android displays.
 
 ## Features
